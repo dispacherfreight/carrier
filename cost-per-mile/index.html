@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trucking Cost per Mile Calculator · Break-Even Rate | Dispacher Freight</title>
+<meta name="description" content="Free cost-per-mile calculator for owner-operators. Enter your fixed and running costs to get your break-even rate per mile, then check if a load is worth taking. English and Spanish.">
+<link rel="canonical" href="https://carriers.dispachertrucking.com/cost-per-mile/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carriers.dispachertrucking.com/cost-per-mile/">
+<meta property="og:title" content="Trucking cost per mile calculator">
+<meta property="og:description" content="Know your break-even rate per mile before you take the next load.">
+<meta property="og:image" content="https://carriers.dispachertrucking.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/track.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Trucking cost per mile calculator","url":"https://carriers.dispachertrucking.com/cost-per-mile/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@id":"https://carriers.dispachertrucking.com/#business","@type":"ProfessionalService","name":"Iron Route Dispacher Freight"}}
+</script>
+<style>
+.tool{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+fieldset{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:18px 20px 20px;margin:0 0 18px}
+legend{font:700 18px var(--display);text-transform:uppercase;letter-spacing:.05em;padding:0 6px}
+.row{display:grid;grid-template-columns:1fr 150px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row label{font-size:16px}
+.row input{font:500 16px var(--mono);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%;text-align:right}
+.out{position:sticky;top:16px}
+.res{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.res .l{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.res .l b{font-family:var(--mono);font-weight:500}
+.big{margin-top:12px;padding:16px;border-radius:8px;background:var(--bg);border-left:6px solid var(--good)}
+.big small{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.big strong{font:800 44px var(--display);font-variant-numeric:tabular-nums}
+.big.neg{border-left-color:var(--bad)}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.lang button{font:600 13px var(--mono);background:transparent;color:var(--muted);border:0;padding:6px 10px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.bar-right{display:flex;gap:14px;align-items:center}
+@media (max-width: 860px){ .tool{grid-template-columns:1fr} .out{position:static} }
+@media (max-width: 420px){ .row{grid-template-columns:1fr 120px} }
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="/"><i aria-hidden="true"></i>Dispacher Freight</a>
+  <div class="bar-right">
+    <a class="phone" data-where="header" href="tel:+13238993701">(323) 899-3701</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero" style="padding-bottom:24px">
+    <p class="kicker" data-i18n="k">Free tool for owner-operators</p>
+    <h1 data-i18n-html="h1">What does each <em>mile</em> cost you?</h1>
+    <p class="lede" data-i18n="lede">Put in your real monthly costs. You get your break-even rate per mile, and you can check any load against it before you say yes.</p>
+  </section>
+
+  <div class="tool">
+    <div>
+      <fieldset>
+        <legend data-i18n="g1">Fixed costs per month</legend>
+        <div class="row"><label for="truck" data-i18n="truck">Truck payment or lease</label><input id="truck" type="number" inputmode="decimal" value="2200"></div>
+        <div class="row"><label for="trailer" data-i18n="trailer">Trailer payment</label><input id="trailer" type="number" inputmode="decimal" value="600"></div>
+        <div class="row"><label for="ins" data-i18n="ins">Insurance</label><input id="ins" type="number" inputmode="decimal" value="1400"></div>
+        <div class="row"><label for="perm" data-i18n="perm">Permits, ELD, IFTA, phone, parking</label><input id="perm" type="number" inputmode="decimal" value="350"></div>
+        <div class="row"><label for="pay" data-i18n="pay">What you want to pay yourself</label><input id="pay" type="number" inputmode="decimal" value="5000"></div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="g2">Running costs</legend>
+        <div class="row"><label for="miles" data-i18n="miles">Miles per month (loaded + empty)</label><input id="miles" type="number" inputmode="decimal" value="10000"></div>
+        <div class="row"><label for="fuel" data-i18n="fuel">Diesel price per gallon</label><input id="fuel" type="number" inputmode="decimal" step="0.01" value="4.90"></div>
+        <div class="row"><label for="mpg" data-i18n="mpg">Miles per gallon</label><input id="mpg" type="number" inputmode="decimal" step="0.1" value="6.5"></div>
+        <div class="row"><label for="maint" data-i18n="maint">Maintenance &amp; tires per mile</label><input id="maint" type="number" inputmode="decimal" step="0.01" value="0.20"></div>
+        <div class="row"><label for="tolls" data-i18n="tolls">Tolls &amp; scales per month</label><input id="tolls" type="number" inputmode="decimal" value="150"></div>
+        <div class="row"><label for="disp" data-i18n="disp">Dispatch fee %</label><input id="disp" type="number" inputmode="decimal" step="0.5" value="8"></div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="g3">Check a load</legend>
+        <div class="row"><label for="lrate" data-i18n="lrate">Load rate ($)</label><input id="lrate" type="number" inputmode="decimal" value="1450"></div>
+        <div class="row"><label for="lmiles" data-i18n="lmiles">Loaded miles</label><input id="lmiles" type="number" inputmode="decimal" value="372"></div>
+        <div class="row"><label for="ldead" data-i18n="ldead">Empty miles to pickup</label><input id="ldead" type="number" inputmode="decimal" value="40"></div>
+      </fieldset>
+    </div>
+
+    <div class="out" aria-live="polite">
+      <div class="res">
+        <span class="kicker" data-i18n="per">Your cost per mile</span>
+        <div class="l"><span data-i18n="o_fixed">Fixed (incl. your pay)</span><b id="oFixed">$0</b></div>
+        <div class="l"><span data-i18n="o_fuel">Fuel</span><b id="oFuel">$0</b></div>
+        <div class="l"><span data-i18n="o_run">Maintenance, tires, tolls</span><b id="oRun">$0</b></div>
+        <div class="l"><span data-i18n="o_cpm">Total cost per mile</span><b id="oCpm">$0</b></div>
+        <div class="big" id="beBox"><small data-i18n="o_be">Break-even rate per loaded+empty mile, after dispatch fee</small><strong id="oBe">$0</strong></div>
+      </div>
+      <div class="res" style="margin-top:16px">
+        <span class="kicker" data-i18n="g3">Check a load</span>
+        <div class="l"><span data-i18n="o_lrpm">Rate per loaded mile</span><b id="oLrpm">$0</b></div>
+        <div class="l"><span data-i18n="o_arpm">Rate per total mile (with empty)</span><b id="oArpm">$0</b></div>
+        <div class="l"><span data-i18n="o_lcost">Cost of this trip</span><b id="oLcost">$0</b></div>
+        <div class="big" id="loadBox"><small data-i18n="o_lprof">Left after costs and your pay</small><strong id="oLprof">$0</strong></div>
+        <p class="note" id="verdict" style="margin:10px 0 0"></p>
+      </div>
+      <p class="note" data-i18n="disc">Estimate only. Use your own numbers: costs change by truck, state and season.</p>
+      <a class="btn btn-primary" href="/#signup" id="cta" data-i18n="cta">Get loads above my break-even</a>
+    </div>
+  </div>
+</main>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+13238993701" data-where="mbar" data-i18n="mb_call">Call</a>
+  <a href="https://wa.me/13238993701" data-where="mbar">WhatsApp</a>
+  <a class="go" href="/#signup" id="mbGo" data-i18n="mb_go">Sign up</a>
+</nav>
+
+<footer style="margin-top:48px"><div class="wrap">
+  <span>Iron Route Dispacher Freight · 1445 S. Cloverdale, Los Angeles, CA 90019 · (323) 899-3701</span>
+  <nav aria-label="More">
+    <a href="/">Home</a>
+    <a href="/box-truck-dispatch/">Box truck dispatch</a>
+    <a href="/dry-van-dispatch-california/">Dry van dispatch CA</a>
+    <a href="/despacho-de-camiones/">Despacho en español</a>
+  </nav>
+</div></footer>
+
+<script>
+(function(){
+  window.dfTrack = window.dfTrack || function(){};
+  var ES = {
+    k:"Herramienta gratis para owner-operators",
+    h1:"¿Cuánto te cuesta cada <em>milla</em>?",
+    lede:"Pon tus costos reales del mes. Te da tu tarifa mínima por milla para no perder dinero, y puedes revisar cualquier carga antes de aceptarla.",
+    g1:"Costos fijos al mes", truck:"Pago o renta del camión", trailer:"Pago del trailer", ins:"Seguro",
+    perm:"Permisos, ELD, IFTA, teléfono, estacionamiento", pay:"Lo que quieres pagarte a ti",
+    g2:"Costos de operación", miles:"Millas al mes (cargado + vacío)", fuel:"Precio del diésel por galón",
+    mpg:"Millas por galón", maint:"Mantenimiento y llantas por milla", tolls:"Casetas y básculas al mes", disp:"% del dispatcher",
+    g3:"Revisar una carga", lrate:"Tarifa de la carga ($)", lmiles:"Millas cargado", ldead:"Millas vacío hasta recoger",
+    per:"Tu costo por milla", o_fixed:"Fijos (incluye tu pago)", o_fuel:"Diésel", o_run:"Mantenimiento, llantas, casetas",
+    o_cpm:"Costo total por milla", o_be:"Tarifa mínima por milla (cargado + vacío), ya con el % del dispatcher",
+    o_lrpm:"Tarifa por milla cargado", o_arpm:"Tarifa por milla total (con vacío)", o_lcost:"Costo de este viaje",
+    o_lprof:"Lo que queda después de costos y tu pago",
+    disc:"Solo es un estimado. Usa tus propios números: los costos cambian según el camión, el estado y la temporada.",
+    cta:"Quiero cargas arriba de mi mínimo", mb_call:"Llamar", mb_go:"Darme de alta",
+    good:"Esta carga cubre tus costos y tu pago.", bad:"Esta carga no cubre tus costos. Negóciala más alta o búscale una mejor recarga."
+  };
+  var EN = {}, lang = "en";
+  document.querySelectorAll("[data-i18n]").forEach(function(el){ EN[el.getAttribute("data-i18n")] = EN[el.getAttribute("data-i18n")] || el.textContent; });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){ EN[el.getAttribute("data-i18n-html")] = el.innerHTML; });
+  EN.good = "This load covers your costs and your pay."; EN.bad = "This load doesn't cover your costs. Negotiate it up or pair it with a better reload.";
+  function setLang(l){
+    lang = l; var d = l === "es" ? ES : EN; document.documentElement.lang = l;
+    document.querySelectorAll("[data-i18n]").forEach(function(el){ var k = el.getAttribute("data-i18n"); if (d[k]) el.textContent = d[k]; });
+    document.querySelectorAll("[data-i18n-html]").forEach(function(el){ var k = el.getAttribute("data-i18n-html"); if (d[k]) el.innerHTML = d[k]; });
+    document.getElementById("lang-en").setAttribute("aria-pressed", l === "en");
+    document.getElementById("lang-es").setAttribute("aria-pressed", l === "es");
+    var href = l === "es" ? "/?lang=es#signup" : "/#signup";
+    document.getElementById("cta").href = href; document.getElementById("mbGo").href = href;
+    try { localStorage.setItem("df-lang", l); } catch(e) {}
+    calc();
+  }
+  var $ = function(id){ return document.getElementById(id); };
+  var n = function(id){ return Math.max(0, parseFloat($(id).value) || 0); };
+  var money = function(x, d){ var s = Math.abs(x).toLocaleString("en-US", {minimumFractionDigits:d, maximumFractionDigits:d}); return (x < 0 ? "−$" : "$") + s; };
+  function calc(){
+    var miles = n("miles") || 1;
+    var fixed = (n("truck") + n("trailer") + n("ins") + n("perm") + n("pay")) / miles;
+    var fuel = n("mpg") ? n("fuel") / n("mpg") : 0;
+    var run = n("maint") + n("tolls") / miles;
+    var cpm = fixed + fuel + run, fee = Math.min(n("disp"), 50) / 100;
+    var be = cpm / (1 - fee);
+    $("oFixed").textContent = money(fixed, 2); $("oFuel").textContent = money(fuel, 2);
+    $("oRun").textContent = money(run, 2); $("oCpm").textContent = money(cpm, 2); $("oBe").textContent = money(be, 2);
+    var rate = n("lrate"), lm = n("lmiles"), dm = n("ldead"), tm = lm + dm;
+    $("oLrpm").textContent = lm ? money(rate / lm, 2) : "–";
+    $("oArpm").textContent = tm ? money(rate / tm, 2) : "–";
+    var cost = cpm * tm, prof = rate * (1 - fee) - cost;
+    $("oLcost").textContent = money(cost, 0);
+    $("oLprof").textContent = (prof >= 0 ? "+" : "") + money(prof, 0);
+    $("loadBox").classList.toggle("neg", prof < 0);
+    $("verdict").textContent = (lang === "es" ? ES : EN)[prof >= 0 ? "good" : "bad"];
+  }
+  document.querySelectorAll("input").forEach(function(i){ i.addEventListener("input", function(){ calc(); window.dfTrack("use_cpm_calculator", {}, true); }); });
+  $("lang-en").addEventListener("click", function(){ setLang("en"); });
+  $("lang-es").addEventListener("click", function(){ setLang("es"); });
+  var saved = "en";
+  try { saved = localStorage.getItem("df-lang") || "en"; } catch(e) {}
+  var qp = (location.search.match(/[?&]lang=(en|es)/) || [])[1]; if (qp) saved = qp;
+  setLang(saved === "es" ? "es" : "en");
+})();
+</script>
+</body>
+</html>
