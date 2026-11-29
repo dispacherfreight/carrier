@@ -3,7 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dispacher Freight Carrier Signup</title>
+<title>Truck Dispatch for Owner-Operators · 8% per Load, No Contract | Dispacher Freight</title>
+<link rel="canonical" href="https://carriers.dispachertrucking.com/">
+<link rel="alternate" hreflang="en" href="https://carriers.dispachertrucking.com/">
+<link rel="alternate" hreflang="es" href="https://carriers.dispachertrucking.com/despacho-de-camiones/">
+<script src="/assets/track.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://carriers.dispachertrucking.com/#business",
+      "name": "Iron Route Dispacher Freight",
+      "alternateName": "Dispacher Freight",
+      "description": "Truck dispatch for owner-operators and small fleets. Flat 8% per load, no contract. Dry van, reefer, flatbed, box truck, cargo van, step deck and power only. Service in English and Spanish.",
+      "url": "https://carriers.dispachertrucking.com/",
+      "image": "https://carriers.dispachertrucking.com/og-image.png",
+      "telephone": "+1-323-899-3701",
+      "email": "carlos.bernal@dispachertrucking.com",
+      "priceRange": "8% per load",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1445 S. Cloverdale",
+        "addressLocality": "Los Angeles",
+        "addressRegion": "CA",
+        "postalCode": "90019",
+        "addressCountry": "US"
+      },
+      "areaServed": {"@type": "Country", "name": "United States"},
+      "availableLanguage": ["English", "Spanish"],
+      "founder": {"@type": "Person", "name": "Carlos Bernal", "jobTitle": "Freight Dispatch Manager"},
+      "sameAs": ["https://dispachertrucking.com/", "https://dispacher.us/"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Do I have to sign a long contract?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work load by load. If it stops making you money, you can stop anytime."}},
+        {"@type": "Question", "name": "Who decides which loads I take?", "acceptedAnswer": {"@type": "Answer", "text": "You do. I bring you the load and the rate, and nothing is booked without your OK."}},
+        {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "A flat 8% of each load I book for you. No setup fee, no weekly minimum."}}
+      ]
+    }
+  ]
+}
+</script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://carriers.dispachertrucking.com/">
 <meta property="og:title" content="Your next load, booked before you deliver | Iron Route Dispacher Freight">
@@ -55,7 +98,7 @@ h3{font-size:22px;font-weight:700;text-transform:uppercase}
 
 /* header */
 header{border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .brand{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
 .brand i{display:inline-block;width:14px;height:22px;background:var(--amber);transform:skewX(-14deg)}
 .bar-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
@@ -65,7 +108,7 @@ header{border-bottom:1px solid var(--line)}
 .phone{font-family:var(--mono);font-weight:500;text-decoration:none;color:var(--ink)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 48px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:48px}
 .hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;text-transform:uppercase}
 .hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--amber) 62%,var(--amber) 92%,transparent 92%)}
 .lede{font-size:20px;max-width:34ch;margin:20px 0 28px;color:var(--ink)}
@@ -103,7 +146,7 @@ header{border-bottom:1px solid var(--line)}
 .equip li{font-family:var(--display);font-weight:600;font-size:19px;text-transform:uppercase;letter-spacing:.05em}
 .equip li.k{font-family:var(--mono);font-size:13px;font-weight:400;color:var(--muted)}
 
-section.block{padding:64px 0}
+section.block{padding-top:64px;padding-bottom:64px}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
 .section-head p{max-width:46ch;margin:0;color:var(--muted)}
 
@@ -179,6 +222,44 @@ form.sheet{background:var(--panel);border:1px solid var(--line);border-radius:12
 
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:15px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:14px;flex-wrap:wrap}
+
+/* about + proof */
+.about{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px}
+.avatar{width:120px;height:120px;border-radius:12px;background:var(--sign);color:var(--sign-ink);display:flex;align-items:center;justify-content:center;font:800 46px var(--display);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.about p{margin:10px 0 0;color:var(--muted)}
+.facts{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:14px;font-family:var(--mono);font-size:14px}
+.facts span::before{content:"■ ";color:var(--amber)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.quote{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--amber);border-radius:10px;padding:20px;margin:0}
+.quote p{margin:0 0 12px;font-size:17px}
+.quote footer,.quote cite{border:0;padding:0;font:500 14px var(--mono);color:var(--muted);font-style:normal}
+.loads{width:100%;border-collapse:collapse;margin-top:24px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+.loads th,.loads td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+.loads th{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.loads td.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.loads-wrap{overflow-x:auto}
+.mc-hint{font-size:13px;color:var(--muted)}
+.mc-hint a[hidden]{display:none}
+.sent{grid-column:1/-1;border:2px solid var(--good);border-radius:10px;padding:18px;background:var(--bg)}
+.sent h3{color:var(--good);margin-bottom:6px}
+.sent p{margin:0 0 10px}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+/* sticky mobile action bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:1fr 1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--panel);border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.35)}
+.mbar a{font:700 16px var(--display);letter-spacing:.05em;text-transform:uppercase;text-align:center;text-decoration:none;padding:12px 6px;border-radius:6px;border:2px solid var(--ink);color:var(--ink)}
+.mbar a.go{background:var(--amber);border-color:var(--amber);color:var(--amber-ink)}
+@media (max-width: 860px){
+  .mbar{display:grid}
+  body{padding-bottom:72px}
+  .quotes{grid-template-columns:1fr}
+}
+@media (max-width: 560px){
+  .about{grid-template-columns:1fr}
+  .avatar{width:88px;height:88px;font-size:34px}
+}
 
 @media (max-width: 860px){
   .hero,.calc,.formgrid,.guarantee .wrap{grid-template-columns:1fr}
@@ -201,7 +282,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap bar">
     <div class="brand"><i aria-hidden="true"></i>Dispacher Freight</div>
     <div class="bar-right">
-      <a class="phone" href="tel:+13238993701">(323) 899-3701</a>
+      <a class="phone" data-where="header" href="tel:+13238993701">(323) 899-3701</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" id="lang-en" aria-pressed="true">EN</button>
         <button type="button" id="lang-es" aria-pressed="false">ES</button>
@@ -218,7 +299,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="lede" data-i18n="lede">I find, negotiate and book your freight so your truck keeps rolling while you drive. Fewer empty days, better rates, zero time on the load boards.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#signup" data-i18n="cta1">Get my next load</a>
-        <a class="btn btn-ghost" href="https://wa.me/13238993701" data-i18n="cta2">WhatsApp Carlos</a>
+        <a class="btn btn-ghost" data-where="hero" href="https://wa.me/13238993701" data-i18n="cta2">WhatsApp Carlos</a>
       </div>
       <div class="terms">
         <span data-i18n="t1">No contract</span>
@@ -270,6 +351,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="step"><span class="n">02</span><h3 data-i18n="s2h">Negotiate the rate</h3><p data-i18n="s2p">I push past the first offer and the board average. You get the number before anything is booked.</p></div>
       <div class="step"><span class="n">03</span><h3 data-i18n="s3h">Handle the paperwork</h3><p data-i18n="s3p">Broker setup packets, rate confirmations and BOL follow-up, so you're not filling forms at the truck stop.</p></div>
       <div class="step"><span class="n">04</span><h3 data-i18n="s4h">Plan the next one</h3><p data-i18n="s4p">While you're loaded, I'm already lining up the reload near your delivery to cut deadhead.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="about" style="padding-top:0">
+    <div class="about">
+      <div class="avatar" id="avatar" aria-hidden="true">CB</div>
+      <div>
+        <span class="kicker" data-i18n="ab_k">Who dispatches your truck</span>
+        <h2 style="margin-top:6px">Carlos Bernal</h2>
+        <p data-i18n="ab_p">Freight Dispatch Manager at Iron Route Dispacher Freight, based in Los Angeles. You talk to me directly, not a call center: I find your loads, negotiate the rate and answer your calls, in English or Spanish.</p>
+        <div class="facts">
+          <span data-i18n="ab_f1">Los Angeles, CA</span>
+          <span data-i18n="ab_f2">English &amp; Español</span>
+          <span data-i18n="ab_f3">Your lanes, your rules</span>
+          <span id="mcFact" hidden></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="proof" hidden>
+      <div class="quotes" id="quotes"></div>
+      <div class="loads-wrap" id="loadsWrap" hidden>
+        <table class="loads">
+          <caption class="kicker" style="text-align:left;padding:0 0 8px" data-i18n="ld_cap">Recent loads I booked</caption>
+          <thead><tr><th data-i18n="ld_lane">Lane</th><th data-i18n="tk2">Equip.</th><th data-i18n="ld_mi">Miles</th><th data-i18n="tk3">Rate</th><th data-i18n="tk4">Per mile</th></tr></thead>
+          <tbody id="loadsBody"></tbody>
+        </table>
+      </div>
     </div>
   </section>
 
@@ -333,7 +442,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="formgrid">
       <div class="contact-card">
         <h2 data-i18n="fh">Get your truck set up</h2>
-        <p style="margin-top:14px" data-i18n="fp">Fill this out in two minutes. Your details go straight to me on WhatsApp, text or email, and I'll call you back the same day.</p>
+        <p style="margin-top:14px" data-i18n="fp">Fill this out in two minutes. Your details reach me right away and I'll call you back the same day.</p>
         <p><span class="kicker" data-i18n="callme">Call or text</span><br><a class="mono" href="tel:+13238993701">(323) 899-3701</a></p>
         <p><span class="kicker">Email</span><br><a class="mono" style="font-size:15px" href="mailto:carlos.bernal@dispachertrucking.com">carlos.bernal@dispachertrucking.com</a></p>
         <p><span class="kicker" data-i18n="card">Business card</span><br><a href="https://dispacher.us/">dispacher.us</a></p>
@@ -343,7 +452,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <form class="sheet" id="sheet" novalidate>
         <div class="f"><label for="fname" data-i18n="l_name">Your name</label><input id="fname" autocomplete="name" required></div>
         <div class="f"><label for="fco" data-i18n="l_co">Company name</label><input id="fco" autocomplete="organization" required></div>
-        <div class="f"><label for="fmc"><span data-i18n="l_mc">MC or DOT number</span></label><input id="fmc" inputmode="numeric" required></div>
+        <div class="f"><label for="fmc"><span data-i18n="l_mc">MC or DOT number</span></label><input id="fmc" required placeholder="MC 123456"><span class="mc-hint"><span id="mcMsg" data-i18n="mc_hint">Write MC or DOT and the number.</span> <a id="mcLink" href="#" target="_blank" rel="noopener" hidden data-i18n="mc_check">Check it on FMCSA SAFER</a></span></div>
         <div class="f"><label for="fphone" data-i18n="l_phone">Cell phone</label><input id="fphone" type="tel" autocomplete="tel" required></div>
         <div class="f"><label for="femail"><span>Email</span> <span class="opt" data-i18n="opt">(optional)</span></label><input id="femail" type="email" autocomplete="email"></div>
         <div class="f"><label for="fequip" data-i18n="l_equip">Equipment</label>
@@ -367,14 +476,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
         <div class="f full"><label for="fnotes"><span data-i18n="l_notes">Anything else I should know?</span> <span class="opt" data-i18n="opt">(optional)</span></label><textarea id="fnotes"></textarea></div>
         <p class="err" id="err" role="alert"></p>
-        <button class="btn btn-primary" type="submit" data-i18n="submit">Prepare my request</button>
+        <input type="text" id="fhp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <button class="btn btn-primary" type="submit" id="submitBtn" data-i18n="submit">Send my request</button>
+
+        <div class="sent" id="sent" hidden>
+          <h3 data-i18n="ok_h">Got it. I'll call you today.</h3>
+          <p data-i18n="ok_p">Your request reached me. If you want an answer even faster, send me a WhatsApp too.</p>
+          <a class="btn btn-primary" id="okWa" data-where="form_ok" href="https://wa.me/13238993701">WhatsApp</a>
+        </div>
 
         <div class="result" id="result" hidden>
-          <h3 data-i18n="r_h">Almost done: send it to Carlos</h3>
+          <h3 data-i18n="r_h">It didn't go through: send it to Carlos</h3>
           <p class="small" data-i18n="r_p">Pick how you want to send it. Your app opens with the message ready; tap send there.</p>
           <pre id="msg"></pre>
           <div class="send-row">
-            <a class="btn btn-primary" id="sWa" href="#">WhatsApp</a>
+            <a class="btn btn-primary" id="sWa" data-where="form_fallback" href="#">WhatsApp</a>
             <a class="btn btn-ghost" id="sSms" href="#" data-i18n="r_sms">Text message</a>
             <a class="btn btn-ghost" id="sMail" href="#">Email</a>
             <button class="btn btn-ghost" type="button" id="sCopy" data-i18n="r_copy">Copy message</button>
@@ -394,14 +510,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 </main>
 
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+13238993701" data-where="mbar" data-i18n="mb_call">Call</a>
+  <a href="https://wa.me/13238993701" data-where="mbar">WhatsApp</a>
+  <a class="go" href="#signup" data-i18n="mb_go">Sign up</a>
+</nav>
+
 <footer>
   <div class="wrap">
-    <span>Dispacher Freight · <a href="https://dispachertrucking.com/">dispachertrucking.com</a></span>
-    <span class="mono">(323) 899-3701</span>
+    <span>Iron Route Dispacher Freight · 1445 S. Cloverdale, Los Angeles, CA 90019 · <a href="https://dispachertrucking.com/">dispachertrucking.com</a></span>
+    <nav aria-label="More">
+      <a href="/cost-per-mile/" data-i18n="nav_cpm">Cost-per-mile calculator</a>
+      <a href="/box-truck-dispatch/">Box truck dispatch</a>
+      <a href="/dry-van-dispatch-california/">Dry van dispatch CA</a>
+      <a href="/despacho-de-camiones/">Despacho en español</a>
+    </nav>
   </div>
 </footer>
 
 <script>
+/* ===== EDIT HERE: real proof for the page =====
+   Everything below stays hidden until you fill it in. Use only real carriers and real loads.
+   photo: put the file in the repo (e.g. "carlos.jpg") and write its name here.
+   mc: your MC / USDOT number if you have one, e.g. "MC 1234567".               */
+var TRUST = {
+  photo: "",
+  mc: "",
+  testimonials: [
+    // { quote: "Carlos kept my reefer loaded all month.", quote_es: "Carlos me tuvo el reefer cargado todo el mes.", name: "Juan P.", detail: "Reefer · Fontana, CA" }
+  ],
+  loads: [
+    // { lane: "Ontario, CA → Phoenix, AZ", equip: "Dry van", miles: 372, rate: 1450 }
+  ]
+};
+/* ============================================== */
+var FORM_ENDPOINT = "https://formsubmit.co/ajax/carlos.bernal@dispachertrucking.com";
+window.dfTrack = window.dfTrack || function(){};
+
 (function(){
   var ES = {
     kicker:"Dispatch de camiones para owner-operators y flotas pequeñas",
@@ -427,23 +572,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     c_disc:"Solo es un estimado, con 4.33 semanas por mes y 5 días de trabajo por semana. El resultado real depende de rutas, equipo y mercado.",
     gh:"Primera semana a mitad de precio", gp:"Date de alta dentro de las 12 horas siguientes a tu primera visita a esta página y tu comisión de la primera semana es 4% en lugar de 8%. Y después tampoco hay contrato.",
     t_left:"Tu oferta termina en", t_done:"Tu oferta de 12 horas terminó. Tarifa normal: 8% fijo por carga, sin contrato.", t_cta:"Quiero mi primera semana al 50%",
-    fh:"Da de alta tu camión", fp:"Llénalo en dos minutos. Tus datos me llegan directo por WhatsApp, texto o correo, y te llamo el mismo día.",
+    fh:"Da de alta tu camión",
     callme:"Llama o escribe", card:"Tarjeta digital",
     l_name:"Tu nombre", l_co:"Nombre de la empresa", l_mc:"Número MC o DOT", l_phone:"Celular", opt:"(opcional)",
     l_equip:"Equipo", choose:"Elige uno", l_trucks:"Número de camiones", l_base:"Base (ciudad, estado)",
     l_lanes:"Rutas o estados preferidos", l_min:"Tarifa mínima por milla", l_now:"¿Cómo consigues cargas hoy?",
     o1:"Busco en load boards yo mismo", o2:"Tengo otro dispatcher", o3:"Clientes o brokers directos", o4:"Tengo autoridad nueva, voy empezando",
-    l_notes:"¿Algo más que deba saber?", submit:"Preparar mi solicitud",
-    r_h:"Casi listo: envíaselo a Carlos", r_p:"Elige cómo enviarlo. Tu app se abre con el mensaje listo; solo toca enviar.",
+    l_notes:"¿Algo más que deba saber?",
+    r_p:"Elige cómo enviarlo. Tu app se abre con el mensaje listo; solo toca enviar.",
     r_sms:"Mensaje de texto", r_copy:"Copiar mensaje", r_fallback:"Si un botón no abre, copia el mensaje y envíalo al",
     q1:"¿Tengo que firmar un contrato largo?", a1:"No. Trabajamos carga por carga. Si deja de convenirte, puedes parar cuando quieras.",
     q2:"¿Quién decide qué cargas tomo?", a2:"Tú. Yo te traigo la carga y la tarifa, y nada se reserva sin tu OK.",
-    q3:"¿Cuánto cuesta?", a3:"Un 8% fijo de cada carga que te reservo. Sin cuota de inicio ni mínimo semanal."
+    q3:"¿Cuánto cuesta?", a3:"Un 8% fijo de cada carga que te reservo. Sin cuota de inicio ni mínimo semanal.",
+    ab_k:"Quién despacha tu camión",
+    ab_p:"Freight Dispatch Manager en Iron Route Dispacher Freight, en Los Ángeles. Hablas directo conmigo, no con un call center: yo busco tus cargas, negocio la tarifa y te contesto el teléfono, en español o en inglés.",
+    ab_f1:"Los Ángeles, CA", ab_f2:"Español e inglés", ab_f3:"Tus rutas, tus reglas",
+    ld_cap:"Cargas recientes que reservé", ld_lane:"Ruta", ld_mi:"Millas",
+    mc_hint:"Escribe MC o DOT y el número.", mc_check:"Verifícalo en FMCSA SAFER",
+    mc_bad:"Revisa el número: MC o DOT con 1 a 8 dígitos.",
+    submit:"Enviar mi solicitud", sending:"Enviando…",
+    ok_h:"Recibido. Te llamo hoy.", ok_p:"Tu solicitud me llegó. Si quieres respuesta todavía más rápido, mándame también un WhatsApp.",
+    r_h:"No se pudo enviar: mándaselo a Carlos",
+    fp:"Llénalo en dos minutos. Tus datos me llegan al instante y te llamo el mismo día.",
+    nav_cpm:"Calculadora de costo por milla", mb_call:"Llamar", mb_go:"Darme de alta"
   };
   var EN = {};
   document.querySelectorAll("[data-i18n]").forEach(function(el){ EN[el.getAttribute("data-i18n")] = EN[el.getAttribute("data-i18n")] || el.textContent; });
   document.querySelectorAll("[data-i18n-html]").forEach(function(el){ EN[el.getAttribute("data-i18n-html")] = el.innerHTML; });
   var lang = "en";
+  function t(k, en){ return lang === "es" && ES[k] ? ES[k] : en; }
   function setLang(l){
     lang = l; var d = l === "es" ? ES : EN;
     document.documentElement.lang = l;
@@ -451,11 +608,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     document.querySelectorAll("[data-i18n-html]").forEach(function(el){ var k = el.getAttribute("data-i18n-html"); if (d[k]) el.innerHTML = d[k]; });
     document.getElementById("lang-en").setAttribute("aria-pressed", l === "en");
     document.getElementById("lang-es").setAttribute("aria-pressed", l === "es");
-    calc();
+    calc(); renderTrust();
     try { localStorage.setItem("df-lang", l); } catch(e) {}
   }
-  document.getElementById("lang-en").addEventListener("click", function(){ setLang("en"); });
-  document.getElementById("lang-es").addEventListener("click", function(){ setLang("es"); });
+  document.getElementById("lang-en").addEventListener("click", function(){ setLang("en"); window.dfTrack("set_language", {language:"en"}); });
+  document.getElementById("lang-es").addEventListener("click", function(){ setLang("es"); window.dfTrack("set_language", {language:"es"}); });
+
+  function esc(x){ return String(x).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function renderTrust(){
+    if (TRUST.photo) document.getElementById("avatar").innerHTML = '<img src="' + esc(TRUST.photo) + '" alt="Carlos Bernal" width="120" height="120">';
+    if (TRUST.mc) { var f = document.getElementById("mcFact"); f.textContent = TRUST.mc; f.hidden = false; }
+    var q = TRUST.testimonials || [], l = TRUST.loads || [];
+    document.getElementById("quotes").innerHTML = q.map(function(x){
+      return '<blockquote class="quote"><p>“' + esc(lang === "es" && x.quote_es ? x.quote_es : x.quote) + '”</p><cite>' + esc(x.name) + (x.detail ? " · " + esc(x.detail) : "") + "</cite></blockquote>";
+    }).join("");
+    document.getElementById("loadsBody").innerHTML = l.map(function(x){
+      return "<tr><td>" + esc(x.lane) + "</td><td>" + esc(x.equip) + '</td><td class="n">' + esc(x.miles) + '</td><td class="n">$' + Number(x.rate).toLocaleString("en-US") + '</td><td class="n">$' + (x.rate / x.miles).toFixed(2) + "</td></tr>";
+    }).join("");
+    document.getElementById("loadsWrap").hidden = !l.length;
+    document.getElementById("proof").hidden = !(q.length || l.length);
+  }
 
   // calculator
   var $ = function(id){ return document.getElementById(id); };
@@ -475,7 +647,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     $("oDiff").textContent = (diff >= 0 ? "+" : "") + fmt(diff);
     $("totalBox").classList.toggle("neg", diff < 0);
   }
-  ["gross","empty","recover","lift"].forEach(function(id){ $(id).addEventListener("input", calc); });
+  ["gross","empty","recover","lift"].forEach(function(id){ $(id).addEventListener("input", function(){ calc(); window.dfTrack("use_calculator", {}, true); }); });
+  document.querySelectorAll('a[href="#signup"]').forEach(function(a){ a.addEventListener("click", function(){ window.dfTrack("click_signup_cta", {where: a.id || a.className}); }); });
 
   // form
   var form = $("sheet");
@@ -487,6 +660,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     if (missing.length){
       $("err").textContent = lang === "es" ? "Completa nombre, empresa, MC/DOT, celular y equipo para continuar." : "Please fill in name, company, MC/DOT, cell phone and equipment to continue.";
       $(missing[0]).focus(); return;
+    }
+    if (!parseMC($("fmc").value)){
+      $("fmc").setAttribute("aria-invalid", true);
+      $("err").textContent = t("mc_bad", "Check the number: MC or DOT with 1 to 8 digits.");
+      $("fmc").focus(); return;
     }
     $("err").textContent = "";
     var v = function(id){ return $(id).value.trim() || "-"; };
@@ -515,8 +693,54 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     $("sWa").href = "https://wa.me/13238993701?text=" + enc;
     $("sSms").href = "sms:+13238993701?&body=" + enc;
     $("sMail").href = "mailto:carlos.bernal@dispachertrucking.com?subject=" + subj + "&body=" + enc;
-    $("result").hidden = false;
-    $("result").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"nearest"});
+    if ($("fhp").value) return; // bot filled the hidden field
+
+    var payload = {
+      _subject: "New carrier: " + v("fco") + " (" + v("fmc") + ")",
+      _template: "table", _captcha: "false",
+      name: v("fname"), company: v("fco"), mc_dot: v("fmc"), phone: v("fphone"), email: v("femail"),
+      equipment: v("fequip"), trucks: v("ftrucks"), home_base: v("fbase"), lanes: v("flanes"),
+      min_rate_per_mile: v("fmin"),
+      finding_loads_today: $("fnow").value ? $("fnow").options[$("fnow").selectedIndex].text : "-",
+      notes: v("fnotes"), language: lang,
+      offer: offerActive() ? "50% off first week (4%), claimed before " + deadlineText() : "standard 8%",
+      page: location.href
+    };
+    if (payload.email !== "-") payload._replyto = payload.email;
+    var btn = $("submitBtn"), label = btn.textContent;
+    btn.disabled = true; btn.textContent = t("sending", "Sending…");
+    var scroll = function(el){ el.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"nearest"}); };
+    var fail = function(){
+      btn.disabled = false; btn.textContent = label;
+      $("result").hidden = false; scroll($("result"));
+      window.dfTrack("lead_failed", {equipment: payload.equipment});
+    };
+    fetch(FORM_ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/json"}, body: JSON.stringify(payload)})
+      .then(function(r){ return r.json().then(function(j){ return {ok: r.ok, j: j}; }); })
+      .then(function(res){
+        if (!res.ok || String(res.j.success) === "false") return fail();
+        btn.hidden = true; $("result").hidden = true;
+        $("okWa").href = "https://wa.me/13238993701?text=" + enc;
+        $("sent").hidden = false; scroll($("sent"));
+        window.dfTrack("generate_lead", {equipment: payload.equipment, trucks: payload.trucks, language: lang, offer: offerActive() ? "50" : "std"});
+      })
+      .catch(fail);
+  });
+
+  // MC / DOT: accept "MC 123456", "mc#123456", "DOT 1234567" or just digits; link to the FMCSA SAFER snapshot.
+  function parseMC(raw){
+    var s = String(raw || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    var m = s.match(/^(MC|MX|FF|USDOT|DOT)?(\d{1,8})$/);
+    if (!m) return null;
+    var type = m[1] === "USDOT" || m[1] === "DOT" ? "USDOT" : m[1] ? "MC_MX" : (m[2].length >= 7 ? "USDOT" : "MC_MX");
+    return {type: type, num: m[2]};
+  }
+  $("fmc").addEventListener("input", function(){
+    var r = parseMC(this.value), a = $("mcLink");
+    if (r) {
+      a.href = "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=" + r.type + "&query_string=" + r.num;
+      a.hidden = false; this.removeAttribute("aria-invalid");
+    } else a.hidden = true;
   });
   $("sCopy").addEventListener("click", function(){
     var b = this;
@@ -555,6 +779,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
   var saved = "en";
   try { saved = localStorage.getItem("df-lang") || "en"; } catch(e) {}
+  var qp = (location.search.match(/[?&]lang=(en|es)/) || [])[1];
+  if (qp) saved = qp;
   setLang(saved === "es" ? "es" : "en");
 })();
 </script>

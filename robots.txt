@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /firma.html
+
+Sitemap: https://carriers.dispachertrucking.com/sitemap.xml
